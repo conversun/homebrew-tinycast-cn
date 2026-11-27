@@ -1,7 +1,7 @@
 cask "tinycast-cn" do
   # `version` and `sha256` are bumped automatically by the tinycast-cn Release CN workflow.
-  version "0.12.15-cn.2"
-  sha256 "19e1a2dfb03c3042172c6f9143091947466041635a82429dec56487e9a0fe870"
+  version "0.17.0-cn.1"
+  sha256 "50e346e396675e498fba002059c80904479b434373e0aade776a58a2ed0dbe25"
   auto_updates true
 
   url "https://github.com/conversun/tinycast-cn/releases/download/v#{version}/Tinycast-CN-#{version}.dmg",
